@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de Privacidade — CypherChat</title>
+  <meta name="description" content="Como o CypherChat trata os dados de quem conversa com empresas pelo WhatsApp e de quem usa o painel de atendimento." />
+  <!--
+    Página sem nenhum arquivo externo (fonte, script, imagem): dá pra subir sozinha em qualquer hospedagem.
+    Ao mudar o sistema (fornecedor novo, prazo de guarda...), atualizar o texto e a data de "Última atualização".
+  -->
+  <style>
+    :root {
+      --primary: #004ac6;
+      --background: #f9f9ff;
+      --surface: #ffffff;
+      --text: #141b2b;
+      --muted: #4b5163;
+      --border: #dfe3ee;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--text);
+      background: var(--background);
+    }
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 40px 20px 36px;
+    }
+    header .wrap { max-width: 720px; margin: 0 auto; }
+    .brand { font-weight: 700; letter-spacing: 0.02em; opacity: 0.9; font-size: 0.95rem; }
+    h1 { margin: 6px 0 8px; font-size: 2rem; line-height: 1.2; }
+    .updated { margin: 0; opacity: 0.85; font-size: 0.95rem; }
+    main { max-width: 760px; margin: 0 auto; padding: 28px 20px 56px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-bottom: 20px;
+    }
+    .summary { border-left: 4px solid var(--primary); }
+    .summary ul { margin: 8px 0 0; padding-left: 20px; }
+    nav ol { margin: 8px 0 0; padding-left: 22px; columns: 2; column-gap: 32px; }
+    nav li { break-inside: avoid; }
+    h2 { font-size: 1.3rem; margin: 0 0 10px; line-height: 1.3; scroll-margin-top: 16px; }
+    h3 { font-size: 1.05rem; margin: 18px 0 6px; }
+    p { margin: 0 0 12px; }
+    ul { margin: 0 0 12px; padding-left: 22px; }
+    li { margin-bottom: 4px; }
+    a { color: var(--primary); overflow-wrap: anywhere; }
+    .muted { color: var(--muted); }
+    table { width: 100%; border-collapse: collapse; margin: 8px 0 12px; font-size: 0.95rem; }
+    th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+    th { background: #f1f3fa; font-weight: 600; }
+    footer { text-align: center; color: var(--muted); font-size: 0.9rem; padding: 0 20px 40px; }
+    @media (max-width: 600px) {
+      h1 { font-size: 1.6rem; }
+      .card { padding: 20px 18px; }
+      nav ol { columns: 1; }
+      table, thead, tbody, tr, th, td { display: block; }
+      thead { display: none; }
+      td { border-bottom: none; padding: 4px 0; }
+      tr { border-bottom: 1px solid var(--border); padding: 10px 0; }
+      td:first-child { font-weight: 600; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand">CypherChat</div>
+      <h1>Política de Privacidade</h1>
+      <p class="updated">Última atualização: 20 de dezembro de 2026</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="card summary" aria-label="Resumo">
+      <strong>Resumo em poucas linhas</strong>
+      <ul>
+        <li>O CypherChat é um sistema de atendimento que empresas usam para conversar com clientes pelo WhatsApp.</li>
+        <li>Guardamos o seu nome, o seu número e o que você manda na conversa, para que a empresa consiga atender você e consultar o histórico depois.</li>
+        <li>Não vendemos dados, não mostramos propaganda e não usamos o seu número para enviar ofertas.</li>
+        <li>Você pode pedir para ver, corrigir ou apagar os seus dados a qualquer momento (<a href="#exclusao">veja como</a>).</li>
+      </ul>
+    </section>
+
+    <nav class="card" aria-label="Índice">
+      <strong>Nesta página</strong>
+      <ol>
+        <li><a href="#quem-somos">Quem somos</a></li>
+        <li><a href="#responsavel">Quem é responsável pelos seus dados</a></li>
+        <li><a href="#dados">Quais dados tratamos</a></li>
+        <li><a href="#finalidades">Para que usamos os dados</a></li>
+        <li><a href="#compartilhamento">Com quem compartilhamos</a></li>
+        <li><a href="#retencao">Por quanto tempo guardamos</a></li>
+        <li><a href="#seguranca">Como protegemos</a></li>
+        <li><a href="#cookies">Cookies e navegador</a></li>
+        <li><a href="#direitos">Seus direitos</a></li>
+        <li><a href="#exclusao">Como pedir a exclusão dos dados</a></li>
+        <li><a href="#menores">Crianças e adolescentes</a></li>
+        <li><a href="#mudancas">Mudanças nesta política</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ol>
+    </nav>
+
+    <section class="card" id="quem-somos">
+      <h2>1. Quem somos</h2>
+      <p>O CypherChat é um sistema de atendimento ao cliente pelo WhatsApp, mantido por Levi Castilho. Empresas contratam o CypherChat para receber as mensagens que os clientes mandam para o WhatsApp delas e distribuir essas conversas entre os seus atendentes.</p>
+      <p>Esta política vale para duas situações:</p>
+      <ul>
+        <li><strong>Você conversa pelo WhatsApp</strong> com uma empresa que usa o CypherChat;</li>
+        <li><strong>Você trabalha</strong> numa dessas empresas e usa o painel de atendimento do CypherChat.</li>
+      </ul>
+      <p>Ela segue a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018).</p>
+    </section>
+
+    <section class="card" id="responsavel">
+      <h2>2. Quem é responsável pelos seus dados</h2>
+      <p>Quando você conversa com uma empresa pelo WhatsApp, quem decide o que fazer com a conversa é <strong>essa empresa</strong>: para a LGPD, ela é a <strong>controladora</strong> dos seus dados.</p>
+      <p>O CypherChat é a ferramenta que a empresa usa: para a LGPD, nós somos o <strong>operador</strong>. Tratamos os dados só para fazer o sistema funcionar para a empresa, seguindo as instruções dela e esta política, e nunca para fins próprios.</p>
+      <p>Se você não souber a quem se dirigir, fale com a gente pelo contato do <a href="#contato">item 13</a>: nós encaminhamos o pedido para a empresa certa e ajudamos a resolver.</p>
+    </section>
+
+    <section class="card" id="dados">
+      <h2>3. Quais dados tratamos</h2>
+
+      <h3>3.1 Se você conversa com uma empresa pelo WhatsApp</h3>
+      <ul>
+        <li><strong>Identificação:</strong> o número de telefone e o nome do seu perfil no WhatsApp. A própria empresa também pode cadastrar o seu nome e o seu número no sistema.</li>
+        <li><strong>Conteúdo da conversa:</strong> as mensagens de texto e os arquivos que você enviar (fotos, áudios, vídeos, documentos e outros), com data e hora.</li>
+        <li><strong>Dados do atendimento:</strong> o setor que você escolheu no menu, o atendente que cuidou da conversa, a situação do atendimento (na fila, em atendimento, encerrado), se as mensagens foram entregues e lidas e o relatório que o atendente escreve ao encerrar.</li>
+        <li><strong>Empresa a que você pertence:</strong> se a empresa que atende você tiver cadastrado essa informação (por exemplo, quando o atendimento é entre empresas).</li>
+      </ul>
+      <p>Só recebemos o que você manda para o número da empresa. Não temos acesso às suas outras conversas, aos seus contatos nem à sua foto de perfil.</p>
+
+      <h3>3.2 Se você usa o painel de atendimento</h3>
+      <ul>
+        <li><strong>Cadastro:</strong> nome, e-mail, função (Administrador, Chefe de Setor ou Funcionário) e setor.</li>
+        <li><strong>Senha:</strong> guardada apenas de forma embaralhada e irreversível (hash). Ninguém, nem nós, consegue ver a sua senha.</li>
+        <li><strong>Registro de atividades:</strong> entradas e saídas do sistema, conversas aceitas e encerradas, arquivos baixados e alterações de cadastro, com data e hora. Também mostramos se você está online.</li>
+        <li><strong>Endereço IP:</strong> usado por pouco tempo, para bloquear tentativas repetidas de login errado.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="finalidades">
+      <h2>4. Para que usamos os dados</h2>
+      <table>
+        <thead>
+          <tr><th>Para quê</th><th>Base legal (LGPD, art. 7º)</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Receber a sua mensagem, mostrar o menu de setores, colocar você na fila e entregar a conversa a um atendente</td>
+            <td>Execução de contrato ou de procedimentos preliminares a pedido do titular (inciso V)</td>
+          </tr>
+          <tr>
+            <td>Guardar o histórico para que a empresa possa continuar o atendimento depois e não pedir as mesmas informações de novo</td>
+            <td>Legítimo interesse da empresa (inciso IX)</td>
+          </tr>
+          <tr>
+            <td>Dar acesso ao painel aos funcionários da empresa e controlar o que cada um pode ver</td>
+            <td>Execução de contrato (inciso V)</td>
+          </tr>
+          <tr>
+            <td>Registrar atividades, impedir acessos indevidos e fazer cópias de segurança</td>
+            <td>Legítimo interesse (inciso IX)</td>
+          </tr>
+          <tr>
+            <td>Atender pedidos de autoridades, quando a lei exigir</td>
+            <td>Cumprimento de obrigação legal (inciso II)</td>
+          </tr>
+        </tbody>
+      </table>
+      <p><strong>Não usamos os seus dados para propaganda.</strong> As mensagens enviadas pelo CypherChat são respostas dentro de um atendimento que você começou. Não vendemos dados e não criamos perfis de consumo.</p>
+    </section>
+
+    <section class="card" id="compartilhamento">
+      <h2>5. Com quem compartilhamos</h2>
+      <ul>
+        <li><strong>A empresa com quem você conversa:</strong> ela vê as suas conversas no painel. Cada empresa que usa o CypherChat tem um banco de dados separado, e uma empresa nunca vê os dados de outra.</li>
+        <li><strong>Meta (WhatsApp):</strong> as mensagens passam pela plataforma WhatsApp Business, da Meta, que é o que permite enviá-las e recebê-las. A Meta trata esses dados conforme as regras dela, incluindo a <a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Política de Privacidade do WhatsApp</a>.</li>
+        <li><strong>Provedor de hospedagem:</strong> a empresa que fornece os servidores onde o CypherChat roda. Ela guarda os dados, mas não usa o conteúdo.</li>
+        <li><strong>Autoridades:</strong> somente quando uma lei ou uma ordem judicial obrigar.</li>
+      </ul>
+      <p>Alguns desses fornecedores, como a Meta, podem tratar dados fora do Brasil. Nesses casos, a transferência segue o que a LGPD exige (arts. 33 a 36).</p>
+    </section>
+
+    <section class="card" id="retencao">
+      <h2>6. Por quanto tempo guardamos</h2>
+      <ul>
+        <li><strong>Conversas e cadastro de contatos:</strong> enquanto a empresa que atendeu você usar o CypherChat e precisar do histórico, ou até um pedido de exclusão.</li>
+        <li><strong>Atendimentos antigos arquivados:</strong> a empresa pode tirar do sistema os atendimentos encerrados há mais de 30 dias. Eles saem do painel e ficam só numa cópia de arquivo protegida, enquanto a empresa precisar consultar o passado.</li>
+        <li><strong>Cópias de segurança automáticas:</strong> são feitas todos os dias e substituídas aos poucos. Nenhuma fica guardada por mais de 12 meses.</li>
+        <li><strong>Cadastro de funcionários e registro de atividades:</strong> enquanto a pessoa tiver acesso ao painel e pelo tempo necessário para a segurança e as obrigações da empresa.</li>
+      </ul>
+      <p>Quando a empresa deixa de usar o CypherChat, os dados dela são apagados ou devolvidos a ela, como combinado no contrato.</p>
+    </section>
+
+    <section class="card" id="seguranca">
+      <h2>7. Como protegemos</h2>
+      <ul>
+        <li>Conexão criptografada (HTTPS) entre o navegador, o WhatsApp e os nossos servidores.</li>
+        <li>Senhas guardadas só como hash (argon2), nunca em texto.</li>
+        <li>Acesso por função: o funcionário vê só a fila do setor dele e as conversas que está atendendo, o chefe vê só as do setor que coordena, e o administrador vê as da própria empresa.</li>
+        <li>Banco de dados separado para cada empresa.</li>
+        <li>Arquivos das conversas só podem ser baixados por quem tem permissão para ver aquela conversa.</li>
+        <li>Limite de tentativas de login e registro das atividades no painel.</li>
+        <li>Cópias de segurança diárias.</li>
+      </ul>
+      <p>Nenhum sistema é 100% seguro. Se acontecer um incidente que possa causar risco ou dano relevante, avisaremos as empresas afetadas e a Autoridade Nacional de Proteção de Dados (ANPD), como a lei determina.</p>
+    </section>
+
+    <section class="card" id="cookies">
+      <h2>8. Cookies e navegador</h2>
+      <p>Quem conversa pelo WhatsApp não recebe nenhum cookie nosso.</p>
+      <p>No painel de atendimento usamos apenas o necessário:</p>
+      <ul>
+        <li><strong>Um cookie de sessão</strong>, que mantém você conectado. Não pode ser lido por scripts da página, dura no máximo 7 dias e é apagado quando você sai do sistema.</li>
+        <li><strong>O código da empresa</strong> que você digitou no login fica salvo no seu navegador, para não precisar digitá-lo de novo.</li>
+      </ul>
+      <p>Não usamos cookies de propaganda nem ferramentas de rastreamento ou de estatísticas de terceiros.</p>
+    </section>
+
+    <section class="card" id="direitos">
+      <h2>9. Seus direitos</h2>
+      <p>Pela LGPD (art. 18), você pode pedir a qualquer momento:</p>
+      <ul>
+        <li>a confirmação de que tratamos dados seus, e acesso a eles;</li>
+        <li>a correção de dados incompletos, errados ou desatualizados;</li>
+        <li>a anonimização, o bloqueio ou a exclusão de dados desnecessários ou tratados em desacordo com a lei;</li>
+        <li>a portabilidade dos dados para outro fornecedor;</li>
+        <li>a exclusão dos dados tratados com o seu consentimento;</li>
+        <li>informações sobre com quem compartilhamos os dados;</li>
+        <li>a revisão de decisões tomadas só por meio automatizado. O CypherChat não toma decisões automáticas sobre você: o menu do WhatsApp só encaminha a conversa para o setor que você escolheu.</li>
+      </ul>
+      <p>Para exercer esses direitos, fale com a empresa que atendeu você ou com a gente (<a href="#contato">item 13</a>). Respondemos em até 15 dias. Você também pode reclamar na Autoridade Nacional de Proteção de Dados: <a href="https://www.gov.br/anpd" target="_blank" rel="noopener noreferrer">www.gov.br/anpd</a>.</p>
+    </section>
+
+    <section class="card" id="exclusao">
+      <h2>10. Como pedir a exclusão dos seus dados</h2>
+      <ol>
+        <li>Envie um e-mail para <a href="mailto:mtlevi.castilho.cardoso@gmail.com">mtlevi.castilho.cardoso@gmail.com</a> com o assunto <em>"Exclusão de dados"</em>.</li>
+        <li>Informe o número de WhatsApp que você usou e o nome da empresa com quem conversou. Se você for funcionário de uma empresa cliente, informe o seu e-mail de acesso ao painel.</li>
+        <li>Podemos pedir uma confirmação simples de que o número ou o e-mail é seu, para evitar que outra pessoa apague os seus dados.</li>
+        <li>Em até 15 dias, junto com a empresa responsável, apagamos o seu cadastro de contato, as conversas e os arquivos do sistema e confirmamos por e-mail.</li>
+      </ol>
+      <p class="muted">Dados que já estiverem em cópias de segurança são apagados conforme essas cópias forem substituídas (as automáticas, em até 12 meses). Até lá, ficam guardados de forma restrita e não são usados para nada. Se a lei obrigar a empresa a guardar algum dado por mais tempo, avisaremos qual e por quê. Apagar uma mensagem no seu aplicativo do WhatsApp não apaga a cópia que a empresa recebeu: para isso, use este pedido.</p>
+    </section>
+
+    <section class="card" id="menores">
+      <h2>11. Crianças e adolescentes</h2>
+      <p>O CypherChat é uma ferramenta de atendimento de empresas e não é feito para crianças. Se soubermos que dados de uma criança foram tratados sem o consentimento de um dos pais ou responsável, apagamos esses dados.</p>
+    </section>
+
+    <section class="card" id="mudancas">
+      <h2>12. Mudanças nesta política</h2>
+      <p>Podemos atualizar esta política quando o sistema mudar, por exemplo ao incluir um fornecedor novo. A data da última atualização fica no topo da página. Mudanças importantes também são avisadas às empresas que usam o CypherChat.</p>
+    </section>
+
+    <section class="card" id="contato">
+      <h2>13. Contato</h2>
+      <p>Dúvidas, pedidos ou reclamações sobre privacidade:</p>
+      <ul>
+        <li><strong>Responsável:</strong> Levi Castilho</li>
+        <li><strong>E-mail:</strong> <a href="mailto:mtlevi.castilho.cardoso@gmail.com">mtlevi.castilho.cardoso@gmail.com</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>CypherChat · Política de Privacidade · versão de 20/12/2026</footer>
+</body>
+</html>
